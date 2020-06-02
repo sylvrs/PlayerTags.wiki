@@ -22,7 +22,7 @@ Tags can easily be constructed, but take 2 parameters:
 * The callback - This is a function that takes in the player it's iterating on.
 
 
-## ExternalPluginTag
+### ExternalPluginTag
 
 There are also a subclass of this tag called ExternalPluginTag. This tag fits in between the name & the callback parameters and requires a Plugin instance to be passed. This is useful for any tags that rely on other plugins.
 
