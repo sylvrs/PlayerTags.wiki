@@ -1,0 +1,1 @@
+This wiki includes API, example images, and all supported tags for the plugin!
