@@ -3,7 +3,7 @@ The plugin comes with an extensive amount of API for adding tags.
 To initially hook into the plugin, use this method:
 `$plugin = Server::getInstance()->getPluginManager()->getPlugin("PlayerTags")`
 
-Accessing the tag factory is relatively simple as well. Simple use the method `$plugin->getTagFactory()`.
+Accessing the tag factory is relatively simple as well. Simply use the method `$plugin->getTagFactory()`.
 
 You can register a tag or a tag group using the TagFactory.
 
@@ -32,4 +32,4 @@ The callback provided in the constructor also passes the plugin that is provided
 
 Tag groups are groups of tags and to create a tag group, you must create a class that extends TagGroup.
 
-TagGroup::load is a needed method & must return an array. When register the tag group, it'll call this function & register any tags returned from the load method.
+TagGroup::load is a needed method & must return an array. When registering the tag group, it'll call this function & register any tags returned from the load method.
